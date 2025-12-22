@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senthil Arumugam S.P | Portfolio</title>
+    <meta name="description" content="Portfolio of Senthil Arumugam S.P - Staff Software Engineer & Architect">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Senthil Arumugam</div>
+                <div class="nav-links">
+                    <a href="#about">About</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#projects">Contributions</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <p class="hero-tagline">Hello, I'm</p>
+                    <h1>Senthil Arumugam S.P</h1>
+                    <p style="font-size: 1.25rem; color: var(--text-secondary); margin-bottom: 2rem;">
+                        Staff Software Engineer & Solution Architect
+                    </p>
+                    <p>
+                        20+ years of experience designing high-availability distributed systems, specializing in
+                        Identity & Access Management (IAM), Observability, and Cloud Modernization.
+                    </p>
+                    <a href="#contact" class="btn">Get in Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container">
+                <h2>About Me</h2>
+                <div class="grid" style="grid-template-columns: 1fr;">
+                    <p>
+                        I am an Okta Certified Professional and AWS Certified Solutions Architect with a proven track
+                        record of architectural leadership in Capital Market, Insurance, and Retail sectors. My
+                        expertise lies in balancing technical innovation with rigorous stability standards.
+                    </p>
+                    <p>
+                        Currently based in the Greater Chicago Area, I specialize in orchestrating Federation SSO, token
+                        lifecycle management, and secure user provisioning. I am also an expert in SRE best practices,
+                        implementing full-stack monitoring ecosystems (Splunk, New Relic, Dynatrace), and driving cloud
+                        digitalization strategies from the ground up.
+                    </p>
+                    <p>
+                        Throughout my career, I have proficiency in building scalable microservices and REST APIs using
+                        Domain-Driven Design (DDD) and SOLID principles, leveraging diverse persistence layers like
+                        Postgres, Oracle, MongoDB, and Riak.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience">
+            <div class="container">
+                <h2>Experience</h2>
+                <div class="grid">
+                    <!-- CDK Staff -->
+                    <div class="card">
+                        <span class="card-subtitle">Oct 2016 – Present</span>
+                        <h3>Staff Software Engineer</h3>
+                        <p style="color: var(--accent); margin-bottom: 0.5rem;">CDK Global | ConnectCDK IAM</p>
+                        <ul style="list-style-position: inside; color: var(--text-secondary); margin-top: 1rem;">
+                            <li>Architected a Hub-and-Spoke Identity model, consolidating disparate product IDPs into a
+                                centralized authentication fabric.</li>
+                            <li>Orchestrated Federated SSO across a complex multi-tenant landscape (Entra ID, Okta,
+                                Google Auth).</li>
+                            <li>Spearheaded design of "Common Login" interface for MFA and identity verification.</li>
+                            <li>Engineered custom authorization servers using Okta Inline Hooks.</li>
+                            <li>Implemented full-stack monitoring via Splunk, New Relic, and Cribl (SRE).</li>
+                        </ul>
+                    </div>
+
+                    <!-- CDK III -->
+                    <div class="card">
+                        <span class="card-subtitle">Sep 2015 – Oct 2016</span>
+                        <h3>Software Engineer III</h3>
+                        <p style="color: var(--accent); margin-bottom: 0.5rem;">CDK Global | Connected Car</p>
+                        <ul style="list-style-position: inside; color: var(--text-secondary); margin-top: 1rem;">
+                            <li>Designed scalable backend REST APIs for the "Connected Car" platform using Amazon SQS.
+                            </li>
+                            <li>Mitigated system latency by optimizing Hibernate/ORM patterns.</li>
+                            <li>Steered migration of mobile apps from Xamarin to ReactJS/Redux.</li>
+                            <li>Owned CI/CD lifecycle using Bamboo and introduced Splunk for vehicle health metrics.
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Sears -->
+                    <div class="card">
+                        <span class="card-subtitle">May 2014 – Sep 2015</span>
+                        <h3>Java Lead / Architect</h3>
+                        <p style="color: var(--accent); margin-bottom: 0.5rem;">Sears Holdings Corp</p>
+                        <ul style="list-style-position: inside; color: var(--text-secondary); margin-top: 1rem;">
+                            <li>Resolved critical database timeouts using MongoDB Sharding with Replica Sets.</li>
+                            <li>Championed Splunk telemetry for "Holiday Season" peak traffic readiness.</li>
+                            <li>Engineered modular backend service layer for Customer Care platform.</li>
+                        </ul>
+                    </div>
+
+                    <!-- State Farm -->
+                    <div class="card">
+                        <span class="card-subtitle">Dec 2011 – May 2014</span>
+                        <h3>Senior Java Developer</h3>
+                        <p style="color: var(--accent); margin-bottom: 0.5rem;">State Farm Insurance</p>
+                        <ul style="list-style-position: inside; color: var(--text-secondary); margin-top: 1rem;">
+                            <li>Architected Self-Service Provisioning Portal for private cloud (VMware automation).</li>
+                            <li>Engineered custom connector between Informatica ETL and Riak.</li>
+                            <li>Optimized Apache HttpClient pooling and secured backend communications.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Chartis -->
+                    <div class="card">
+                        <span class="card-subtitle">Jun 2007 – Nov 2011</span>
+                        <h3>Project & Module Lead</h3>
+                        <p style="color: var(--accent); margin-bottom: 0.5rem;">Chartis Insurance (AIG)</p>
+                        <ul style="list-style-position: inside; color: var(--text-secondary); margin-top: 1rem;">
+                            <li>Led architecture of "One Claim" and "Global Claims" using ESB and BPEL.</li>
+                            <li>Directed "Sun Java Migration" and legacy system consolidation.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Sharekhan -->
+                    <div class="card">
+                        <span class="card-subtitle">Feb 2005 – May 2007</span>
+                        <h3>Java Developer</h3>
+                        <p style="color: var(--accent); margin-bottom: 0.5rem;">Sharekhan Private Ltd</p>
+                        <ul style="list-style-position: inside; color: var(--text-secondary); margin-top: 1rem;">
+                            <li>Developed low-latency high-frequency trading modules (Java Multithreading, JMS).</li>
+                            <li>Engineered UDP-based Feed Adapter for real-time stock market feeds.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <div class="container">
+                <h2>Contributions & Certifications</h2>
+                <div class="grid">
+                    <!-- Open Source -->
+                    <div class="card">
+                        <h3>Open Source Contribution</h3>
+                        <p style="color: var(--accent); margin-bottom: 0.5rem;">Spring Integration Framework</p>
+                        <p>Authored and implemented the MongoDB Metadata Store feature, officially released in Spring
+                            Integration version 4.2 (a core contribution to the ecosystem).</p>
+                        <div class="skills-wrapper" style="margin-top: 1rem;">
+                            <span class="skill-tag">Java</span>
+                            <span class="skill-tag">Spring</span>
+                            <span class="skill-tag">MongoDB</span>
+                            <span class="skill-tag">Open Source</span>
+                        </div>
+                    </div>
+
+                    <!-- Certifications -->
+                    <div class="card">
+                        <h3>Certifications</h3>
+                        <ul style="list-style-position: inside; color: var(--text-secondary); margin-top: 1rem;">
+                            <li><strong>Okta Certified:</strong> Professional, Administrator, Consultant, Developer</li>
+                            <li><strong>AWS Certified:</strong> Solutions Architect – Associate</li>
+                        </ul>
+                    </div>
+
+                    <!-- Volunteering -->
+                    <div class="card">
+                        <h3>Volunteering</h3>
+                        <p style="color: var(--accent); margin-bottom: 0.5rem;">ISTC Externship Mentor</p>
+                        <p>Collaborated with Illinois Science & Technology Coalition to mentor high school teachers,
+                            developing project-based learning modules aligning with real-world engineering challenges.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <div class="container">
+                <h2>Technical Skills</h2>
+
+                <h3 style="font-size: 1.2rem; margin-top: 1.5rem; margin-bottom: 0.5rem;">Identity & Access Management
+                </h3>
+                <div class="skills-wrapper">
+                    <span class="skill-tag">Okta (SSO, Federation, LCM)</span>
+                    <span class="skill-tag">OAuth 2.0</span>
+                    <span class="skill-tag">OIDC</span>
+                    <span class="skill-tag">SAML</span>
+                    <span class="skill-tag">PKCE</span>
+                    <span class="skill-tag">SCIM</span>
+                    <span class="skill-tag">JIT Provisioning</span>
+                </div>
+
+                <h3 style="font-size: 1.2rem; margin-top: 1.5rem; margin-bottom: 0.5rem;">Cloud & Infrastructure</h3>
+                <div class="skills-wrapper">
+                    <span class="skill-tag">AWS (Certified SA)</span>
+                    <span class="skill-tag">GCP</span>
+                    <span class="skill-tag">Terraform</span>
+                    <span class="skill-tag">Kubernetes</span>
+                    <span class="skill-tag">Docker</span>
+                    <span class="skill-tag">AWS Well-Architected</span>
+                </div>
+
+                <h3 style="font-size: 1.2rem; margin-top: 1.5rem; margin-bottom: 0.5rem;">SRE & Observability</h3>
+                <div class="skills-wrapper">
+                    <span class="skill-tag">Splunk</span>
+                    <span class="skill-tag">New Relic</span>
+                    <span class="skill-tag">Cribl</span>
+                    <span class="skill-tag">Dynatrace</span>
+                    <span class="skill-tag">CloudWatch</span>
+                </div>
+
+                <h3 style="font-size: 1.2rem; margin-top: 1.5rem; margin-bottom: 0.5rem;">Languages & Frameworks</h3>
+                <div class="skills-wrapper">
+                    <span class="skill-tag">Java (Expert)</span>
+                    <span class="skill-tag">Spring Boot</span>
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">SQL/PLSQL</span>
+                    <span class="skill-tag">ReactJS</span>
+                    <span class="skill-tag">Microservices</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="education">
+            <div class="container">
+                <h2>Education</h2>
+                <div class="grid">
+                    <div class="card" style="border: none; background: transparent; padding-left: 0;">
+                        <h3>Master of Science in Data Science</h3>
+                        <p style="color: var(--accent);">Illinois Institute of Technology (In Progress)</p>
+                    </div>
+                    <div class="card" style="border: none; background: transparent; padding-left: 0;">
+                        <h3>Bachelor of Engineering</h3>
+                        <p style="color: var(--accent);">Electrical and Electronics Engineering</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <div style="text-align: center; max-width: 600px; margin: 0 auto;">
+                    <h2>Get In Touch</h2>
+                    <p>
+                        I'm currently driving digitalization strategies and architectural leadership. Feel free to reach
+                        out via email.
+                    </p>
+                    <a href="mailto:Senthil.Aru@Gmail.com" class="btn">Senthil.Aru@Gmail.com</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Senthil Arumugam S.P. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
